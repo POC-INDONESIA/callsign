@@ -1,4 +1,4 @@
 # OC62LHV
-![Foto](https://portal.pocindonesia.web.id//data/foto/1/d/4/1d4d11255f140b0a2574731e5a6d7db2.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/3/8/1/38123d0f8393f3f3ddfab7f001cdb65d.jpg)    
 Nama: SUHADI    
 Domisili: Kabupaten Kutai Timur    
