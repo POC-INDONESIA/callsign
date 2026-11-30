@@ -1,4 +1,4 @@
 # OC62JUM
-![Foto](https://portal.pocindonesia.web.id//data/foto/c/0/8/c085a19bf71bb20864a4c2e9e73ea225.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/a/3/0/a3036e5fb0c825318d5912aa03e7f2a0.jpg)    
 Nama: JUMRI    
 Domisili: Kota Balikpapan    

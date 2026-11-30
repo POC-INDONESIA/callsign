@@ -1,4 +1,4 @@
 # OC62ATS
-![Foto](https://portal.pocindonesia.web.id//data/foto/6/1/e/61e6c18f9b2b1661fec3fe911311c27d.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/9/c/5/9c53921026da97feeef98feb3d71ee76.jpg)    
 Nama: SUHERMAN PANRITA    
 Domisili: Kabupaten Soppeng    
