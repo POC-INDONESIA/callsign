@@ -1,4 +1,4 @@
 # OC62WR
-![Foto](https://portal.pocindonesia.web.id//data/foto/5/f/7/5f7cf4941c9f0c107a683c892deaa6e9.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/4/6/6/4669783f8fda5f6430c012e88086f461.jpg)    
 Nama: RAFIDDIN RIZAL DJAKARIA    
 Domisili: Kota Samarinda    
