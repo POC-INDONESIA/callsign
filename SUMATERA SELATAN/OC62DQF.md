@@ -1,4 +1,4 @@
 # OC62DQF
-![Foto](https://portal.pocindonesia.web.id//data/foto/c/a/4/ca4b22925b088123b6ffa99979a8fbbf.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/5/b/2/5b2a7d04a3dcb0d40ec11d7c5367aecd.jpg)    
 Nama: EKO BUDI WIJANARKO    
 Domisili: Kabupaten Ogan Komering Ilir    

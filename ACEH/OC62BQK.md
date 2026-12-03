@@ -1,4 +1,4 @@
 # OC62BQK
-![Foto](https://portal.pocindonesia.web.id//data/foto/0/e/7/0e72d2ff401f3b79c6152050245da955.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/1/8/8/188faeaa44d59750997ccf56475031b4.jpg)    
 Nama: Indra satriawan    
 Domisili: Kabupaten Bener Meriah    
