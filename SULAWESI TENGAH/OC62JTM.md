@@ -1,4 +1,4 @@
 # OC62JTM
-![Foto](https://portal.pocindonesia.web.id//data/foto/a/4/c/a4ce15a947be14b3125aa304bbcc7031.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/7/b/6/7b699f395c2cb5883fabb2e4840eba89.jpg)    
 Nama: JUPRI L    
 Domisili: Kabupaten Toli-Toli    

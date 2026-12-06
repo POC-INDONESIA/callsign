@@ -1,4 +1,4 @@
 # OC62TWL
-![Foto](https://portal.pocindonesia.web.id//data/foto/3/3/c/33c0ed399762bc140ca578d88554e2b8.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/b/4/c/b4c1a615cf6936edb98790944e5bb993.jpg)    
 Nama: TEGUH WIDODO LESWANTORO    
 Domisili: Kabupaten Ogan Komering Ulu Timu    

@@ -1,4 +1,4 @@
 # OC62SET
-![Foto](https://portal.pocindonesia.web.id//data/foto/6/c/4/6c4a577d8af42bf52359dec30d138a4c.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/c/d/7/cd7f42e075b808b7a9ffbe93998b58fb.jpg)    
 Nama: TAJWID  HI.AKRAB    
 Domisili: Kabupaten Parigi Moutong    
