@@ -1,4 +1,4 @@
 # OC62OA
-![Foto](https://portal.pocindonesia.web.id//data/foto/6/9/3/6936ee291bbf72d222d322768672e5e1.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/5/2/3/5234535b36e349e2438b520754ff1493.jpg)    
 Nama: AGUSTIAN HERLAMBANG    
 Domisili: Kota Batam    
