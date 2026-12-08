@@ -1,4 +1,4 @@
 # OC62PDX
-![Foto](https://portal.pocindonesia.web.id//data/foto/2/6/a/26afcdf94feaed9cb3ba1e982f351bd1.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/c/d/7/cd76c48720418b89242628f2c2ea82e8.jpg)    
 Nama: Sinta Saefiah Rahmadana    
-Domisili: KOTA TANGERANG    
+Domisili: Kota Tangerang    
