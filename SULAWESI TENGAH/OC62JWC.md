@@ -1,4 +1,4 @@
 # OC62JWC
-![Foto](https://portal.pocindonesia.web.id//data/foto/a/5/a/a5a45fe09775adbdf62202ec05e93371.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/1/2/1/12101149ae5c93a14297a6fd72a03229.jpg)    
 Nama: MARUSDIN ABD.GAFAR    
 Domisili: Kabupaten Toli-Toli    

@@ -1,4 +1,4 @@
 # OC62JVZ
-![Foto](https://portal.pocindonesia.web.id//data/foto/9/a/5/9a58c6596da468fd1fb9f8bde771c6e4.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/c/f/8/cf8199be24e55f430b4178445336b75b.jpg)    
 Nama: Mahrani    
 Domisili: Kabupaten Toli-Toli    
