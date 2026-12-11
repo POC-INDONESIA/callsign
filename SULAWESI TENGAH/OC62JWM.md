@@ -1,4 +1,4 @@
 # OC62JWM
-![Foto](https://portal.pocindonesia.web.id//data/foto/c/a/5/ca5c351e41f4d66c59006870ad1b1308.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/3/7/3/3737e8bc1fba3305e2d6f1544d49e871.jpg)    
 Nama: ABD RABIUN    
 Domisili: Kabupaten Parigi Moutong    
