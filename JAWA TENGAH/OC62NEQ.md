@@ -1,4 +1,4 @@
 # OC62NEQ
-![Foto](https://portal.pocindonesia.web.id//data/foto/f/c/a/fcaa0b31c6ab627d65aeff1ae84c0d6c.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/4/d/1/4d199aca8d25d7837ec5fd3e9036aad4.jpg)    
 Nama: Rusmadi Hadi Prayitno    
 Domisili: KAB. BANYUMAS    

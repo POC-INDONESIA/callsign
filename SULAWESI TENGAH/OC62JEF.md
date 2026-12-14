@@ -1,4 +1,4 @@
 # OC62JEF
-![Foto](https://portal.pocindonesia.web.id//data/foto/a/7/d/a7d73adb16d46fb27cbe4ad7aa5c2ee1.jpg)    
+![Foto](https://portal.pocindonesia.web.id//data/foto/5/d/9/5d98a74edfc17df6b0ce06674c851e18.jpg)    
 Nama: YEFRISON LANTO MAWO PADJAMU    
 Domisili: Kota Palu    
