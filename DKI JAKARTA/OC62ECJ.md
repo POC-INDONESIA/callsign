@@ -1,4 +1,4 @@
 # OC62ECJ
-![Foto](https://portal.pocindonesia.web.id//data/foto/b/2/5/b2524a0373a32879bff91d7c83d1d599.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/b/2/5/b2524a0373a32879bff91d7c83d1d599.jpg)    
 Nama: Alifian Rachmansyah    
 Domisili: KOTA ADM. JAKARTA SELATAN    

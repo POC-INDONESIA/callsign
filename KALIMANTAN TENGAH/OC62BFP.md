@@ -1,4 +1,4 @@
 # OC62BFP
-![Foto](https://portal.pocindonesia.web.id//data/foto/c/6/c/c6c7ce11af848bbe4e642b67e36b4167.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/c/6/c/c6c7ce11af848bbe4e642b67e36b4167.jpg)    
 Nama: Sri widodo    
 Domisili: KAB. KOTAWARINGIN BARAT    

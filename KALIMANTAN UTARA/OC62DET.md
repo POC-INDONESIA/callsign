@@ -1,4 +1,4 @@
 # OC62DET
-![Foto](https://portal.pocindonesia.web.id//data/foto/2/1/6/216f24f3c8694a0b084ed73f5d3bc60b.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/2/1/6/216f24f3c8694a0b084ed73f5d3bc60b.jpg)    
 Nama: Anwar    
 Domisili: KAB. MALINAU    

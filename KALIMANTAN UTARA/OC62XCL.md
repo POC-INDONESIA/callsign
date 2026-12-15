@@ -1,4 +1,4 @@
 # OC62XCL
-![Foto](https://portal.pocindonesia.web.id//data/foto/d/1/8/d185e5fcd4fb7905cb1a0ac63edb9377.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/d/1/8/d185e5fcd4fb7905cb1a0ac63edb9377.jpg)    
 Nama: Ahyadi    
 Domisili: KOTA TARAKAN    

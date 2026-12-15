@@ -1,4 +1,4 @@
 # OC62ZFH
-![Foto](https://portal.pocindonesia.web.id//data/foto/2/d/3/2d3de65a3de24dab790edc78a503b2f8.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/2/d/3/2d3de65a3de24dab790edc78a503b2f8.jpg)    
 Nama: I MADE PUTU ARDANA    
 Domisili: Kota Mataram    

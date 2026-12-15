@@ -1,4 +1,4 @@
 # OC62FEV
-![Foto](https://portal.pocindonesia.web.id//data/foto/7/3/f/73f509d2d093f579fa152a5bff1e136d.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/7/3/f/73f509d2d093f579fa152a5bff1e136d.jpg)    
 Nama: JOHANSYAH    
 Domisili: Kabupaten Banjar    

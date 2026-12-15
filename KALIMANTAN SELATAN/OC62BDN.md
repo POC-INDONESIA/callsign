@@ -1,4 +1,4 @@
 # OC62BDN
-![Foto](https://portal.pocindonesia.web.id//data/foto/1/e/1/1e19c61fcdf11e7425673425741f5084.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/1/e/1/1e19c61fcdf11e7425673425741f5084.jpg)    
 Nama: M. YUSUF    
 Domisili: KOTA BANJARMASIN    

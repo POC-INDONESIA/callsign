@@ -1,4 +1,4 @@
 # OC62OFH
-![Foto](https://portal.pocindonesia.web.id//data/foto/5/2/2/522a03ef35d4524d725f0cbb1f39cc0a.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/5/2/2/522a03ef35d4524d725f0cbb1f39cc0a.jpg)    
 Nama: Asep uyun    
 Domisili: KAB. GARUT    

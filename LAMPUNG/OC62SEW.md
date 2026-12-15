@@ -1,4 +1,4 @@
 # OC62SEW
-![Foto](https://portal.pocindonesia.web.id//data/foto/9/3/7/937588168f2a963db40303eda9e7dc6b.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/9/3/7/937588168f2a963db40303eda9e7dc6b.jpg)    
 Nama: Yusniardi    
 Domisili: KAB. TANGGAMUS    

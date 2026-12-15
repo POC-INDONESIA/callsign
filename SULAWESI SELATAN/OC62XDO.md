@@ -1,4 +1,4 @@
 # OC62XDO
-![Foto](https://portal.pocindonesia.web.id//data/foto/c/6/7/c670d9739a6aca10be94f4808889df21.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/c/6/7/c670d9739a6aca10be94f4808889df21.jpg)    
 Nama: MUHAMMAD BASRI    
 Domisili: KAB. ENREKANG    

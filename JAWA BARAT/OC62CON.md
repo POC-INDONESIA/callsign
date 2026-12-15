@@ -1,4 +1,4 @@
 # OC62CON
-![Foto](https://portal.pocindonesia.web.id//data/foto/4/2/1/4211034b00d2c3330f782fcc69effc99.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/4/2/1/4211034b00d2c3330f782fcc69effc99.jpg)    
 Nama: Dadang    
 Domisili: Kota Tasikmalaya    

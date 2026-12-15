@@ -1,4 +1,4 @@
 # OC62CDN
-![Foto](https://portal.pocindonesia.web.id//data/foto/4/6/a/46a31aabfdeb3daf571aeac4574499f2.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/4/6/a/46a31aabfdeb3daf571aeac4574499f2.jpg)    
 Nama: A.Zaini    
 Domisili: Kota Administrasi Jakarta Timur    

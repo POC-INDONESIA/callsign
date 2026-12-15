@@ -1,4 +1,4 @@
 # OC62DGB
-![Foto](https://portal.pocindonesia.web.id//data/foto/1/8/7/18744b8db2b82e5286c39545501218b3.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/1/8/7/18744b8db2b82e5286c39545501218b3.jpg)    
 Nama: Zubir Man    
 Domisili: Kota Mataram    

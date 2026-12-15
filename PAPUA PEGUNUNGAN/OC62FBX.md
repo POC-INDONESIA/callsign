@@ -1,4 +1,4 @@
 # OC62FBX
-![Foto](https://portal.pocindonesia.web.id//data/foto/a/3/e/a3e316d89ca71a272695a027d9936709.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/a/3/e/a3e316d89ca71a272695a027d9936709.jpg)    
 Nama: NOFRIANTO PATRA    
 Domisili:     

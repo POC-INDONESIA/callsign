@@ -1,4 +1,4 @@
 # OC62NAK
-![Foto](https://portal.pocindonesia.web.id//data/foto/9/8/c/98cf00e61beabb8c7ade8f8d2f340b94.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/9/8/c/98cf00e61beabb8c7ade8f8d2f340b94.jpg)    
 Nama: I KETUT SUITA    
 Domisili: Kota Denpasar    

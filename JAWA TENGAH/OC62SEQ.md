@@ -1,4 +1,4 @@
 # OC62SEQ
-![Foto](https://portal.pocindonesia.web.id//data/foto/e/d/d/eddb641453bb22ebb26f45f5f1f217de.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/e/d/d/eddb641453bb22ebb26f45f5f1f217de.jpg)    
 Nama: Ragiwan Suripto    
 Domisili: KAB. BANYUMAS    

@@ -1,4 +1,4 @@
 # OC62TUT
-![Foto](https://portal.pocindonesia.web.id//data/foto/d/3/7/d3735499d00b00bc28ad03670ac961d7.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/d/3/7/d3735499d00b00bc28ad03670ac961d7.jpg)    
 Nama: TUTI FARIDA    
 Domisili: Kabupaten Tulungagung    

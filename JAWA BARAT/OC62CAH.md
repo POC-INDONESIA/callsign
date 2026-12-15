@@ -1,4 +1,4 @@
 # OC62CAH
-![Foto](https://portal.pocindonesia.web.id//data/foto/c/2/3/c23b39c7aa24e194c7272e701f972269.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/c/2/3/c23b39c7aa24e194c7272e701f972269.jpg)    
 Nama: Wisnu Aji    
 Domisili: KAB. PURWAKARTA    

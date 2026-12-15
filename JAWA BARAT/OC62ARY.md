@@ -1,4 +1,4 @@
 # OC62ARY
-![Foto](https://portal.pocindonesia.web.id//data/foto/2/8/a/28ab69be9da44a6b728c9e98b0e77a06.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/2/8/a/28ab69be9da44a6b728c9e98b0e77a06.jpg)    
 Nama: Agus Arifianto     
 Domisili: KAB. BEKASI    

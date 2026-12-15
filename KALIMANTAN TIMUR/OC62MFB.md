@@ -1,4 +1,4 @@
 # OC62MFB
-![Foto](https://portal.pocindonesia.web.id//data/foto/d/b/4/db4d869b35e1d2afc2e0880716d1d4d4.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/d/b/4/db4d869b35e1d2afc2e0880716d1d4d4.jpg)    
 Nama: KIRMANTA    
 Domisili: KOTA BALIKPAPAN    

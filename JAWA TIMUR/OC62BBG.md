@@ -1,4 +1,4 @@
 # OC62BBG
-![Foto](https://portal.pocindonesia.web.id//data/foto/1/d/1/1d18ed671b75af1659fa52d5d321d738.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/1/d/1/1d18ed671b75af1659fa52d5d321d738.jpg)    
 Nama: Iwan Kasiantoro    
 Domisili: KOTA SURABAYA    

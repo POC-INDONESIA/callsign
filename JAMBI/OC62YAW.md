@@ -1,4 +1,4 @@
 # OC62YAW
-![Foto](https://portal.pocindonesia.web.id//data/foto/7/4/1/741849c07f803d6a894ee14dcbf349b6.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/7/4/1/741849c07f803d6a894ee14dcbf349b6.jpg)    
 Nama: DWI HARIANTO     
 Domisili: KAB. TEBO    

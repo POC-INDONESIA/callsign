@@ -1,4 +1,4 @@
 # OC62JBC
-![Foto](https://portal.pocindonesia.web.id//data/foto/a/f/3/af3884756593b2d187fd99c842673a84.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/a/f/3/af3884756593b2d187fd99c842673a84.jpg)    
 Nama: Angga Pramadita    
 Domisili: Kota Tasikmalaya    

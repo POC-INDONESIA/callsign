@@ -1,4 +1,4 @@
 # OC62UDM
-![Foto](https://portal.pocindonesia.web.id//data/foto/c/7/3/c73d66a53960e60b03e234fafccca87e.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/c/7/3/c73d66a53960e60b03e234fafccca87e.jpg)    
 Nama: SINONG    
 Domisili: Kabupaten Tapanuli Selatan    

@@ -1,4 +1,4 @@
 # OC62PBI
-![Foto](https://portal.pocindonesia.web.id//data/foto/2/e/c/2eccfa10462de7be8e2841b806530500.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/2/e/c/2eccfa10462de7be8e2841b806530500.jpg)    
 Nama: BUDIHARTO     
 Domisili:     

@@ -1,4 +1,4 @@
 # OC62XET
-![Foto](https://portal.pocindonesia.web.id//data/foto/2/0/6/206be0231668a773499bc8a3f8ab0076.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/2/0/6/206be0231668a773499bc8a3f8ab0076.jpg)    
 Nama: MUHAMMAD AL AMIN,S.PD.I    
 Domisili: KAB. HULU SUNGAI TENGAH    

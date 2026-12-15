@@ -1,4 +1,4 @@
 # OC62PFL
-![Foto](https://portal.pocindonesia.web.id//data/foto/7/8/4/7840e9372bfdace64786e9038f799192.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/7/8/4/7840e9372bfdace64786e9038f799192.jpg)    
 Nama: Heri Supriyatno    
 Domisili: KAB. BANYUMAS    

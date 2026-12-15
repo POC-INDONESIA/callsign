@@ -1,4 +1,4 @@
 # OC62IGG
-![Foto](https://portal.pocindonesia.web.id//data/foto/6/6/f/66f2ee5bed4acd10718d3d0ca6e49856.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/6/6/f/66f2ee5bed4acd10718d3d0ca6e49856.jpg)    
 Nama: Didik Mudjiono    
 Domisili: KOTA SURABAYA    

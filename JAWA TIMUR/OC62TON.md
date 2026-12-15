@@ -1,4 +1,4 @@
 # OC62TON
-![Foto](https://portal.pocindonesia.web.id//data/foto/c/c/7/cc76747e734e8648ccb8bc200687ace1.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/c/c/7/cc76747e734e8648ccb8bc200687ace1.jpg)    
 Nama: ANTON HENDRAWAN    
 Domisili: Kabupaten Banyuwangi    

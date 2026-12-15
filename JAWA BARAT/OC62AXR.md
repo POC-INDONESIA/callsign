@@ -1,4 +1,4 @@
 # OC62AXR
-![Foto](https://portal.pocindonesia.web.id//data/foto/1/f/d/1fdd0b306760b4d78962bee94ee328f1.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/1/f/d/1fdd0b306760b4d78962bee94ee328f1.jpg)    
 Nama: PURNAMA    
 Domisili: Kota Tasikmalaya    

@@ -1,4 +1,4 @@
 # OC62VFT
-![Foto](https://portal.pocindonesia.web.id//data/foto/a/b/4/ab47a65bbd05165056ea7bbe82e2f49c.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/a/b/4/ab47a65bbd05165056ea7bbe82e2f49c.jpg)    
 Nama: PADI    
 Domisili: KAB. PASURUAN    

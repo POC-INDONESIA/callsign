@@ -1,4 +1,4 @@
 # OC62CGS
-![Foto](https://portal.pocindonesia.web.id//data/foto/7/a/d/7ad081d1adb28993d011094b52419663.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/7/a/d/7ad081d1adb28993d011094b52419663.jpg)    
 Nama: Fatur R    
 Domisili: Kabupaten Tulungagung    

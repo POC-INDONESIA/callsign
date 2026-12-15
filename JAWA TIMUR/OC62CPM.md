@@ -1,4 +1,4 @@
 # OC62CPM
-![Foto](https://portal.pocindonesia.web.id//data/foto/7/d/1/7d1059ee91220f1a180aa3fd4d4f20e4.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/7/d/1/7d1059ee91220f1a180aa3fd4d4f20e4.jpg)    
 Nama: MUHAMMAD SAID. S. RUDY HATALA    
 Domisili: KOTA SURABAYA    

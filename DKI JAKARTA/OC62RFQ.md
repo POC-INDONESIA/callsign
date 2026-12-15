@@ -1,4 +1,4 @@
 # OC62RFQ
-![Foto](https://portal.pocindonesia.web.id//data/foto/d/e/b/deb3eb7cac2a9831cc33a7342170c46c.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/d/e/b/deb3eb7cac2a9831cc33a7342170c46c.jpg)    
 Nama: Liwa Santoso    
 Domisili: Kota Administrasi Jakarta Barat    

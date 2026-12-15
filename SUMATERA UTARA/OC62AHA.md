@@ -1,4 +1,4 @@
 # OC62AHA
-![Foto](https://portal.pocindonesia.web.id//data/foto/4/d/b/4db517be039b5afb45640d0f24c3cf7e.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/4/d/b/4db517be039b5afb45640d0f24c3cf7e.jpg)    
 Nama: Fadjar Wahyu Tridjono    
 Domisili: Kabupaten Deli Serdang    

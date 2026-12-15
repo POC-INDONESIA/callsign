@@ -1,4 +1,4 @@
 # OC62LFS
-![Foto](https://portal.pocindonesia.web.id//data/foto/9/f/1/9f17018b6ff44e3754e447867eee4124.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/9/f/1/9f17018b6ff44e3754e447867eee4124.jpg)    
 Nama: PURWOKO    
 Domisili: KOTA DEPOK    

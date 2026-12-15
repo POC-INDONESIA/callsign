@@ -1,4 +1,4 @@
 # OC62ZUL
-![Foto](https://portal.pocindonesia.web.id//data/foto/9/9/d/99d8e3ab2edf289f526e53df8dcba3c6.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/9/9/d/99d8e3ab2edf289f526e53df8dcba3c6.jpg)    
 Nama: Zulfikar Hamonangan, S.H.    
 Domisili: Kota Tangerang    

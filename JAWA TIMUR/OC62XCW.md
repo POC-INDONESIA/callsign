@@ -1,4 +1,4 @@
 # OC62XCW
-![Foto](https://portal.pocindonesia.web.id//data/foto/4/1/2/4126b17d96ea8025bfc381d35c6447a9.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/4/1/2/4126b17d96ea8025bfc381d35c6447a9.jpg)    
 Nama: DIAN CHRISTANTO KURNIAWAN,ST    
 Domisili: KOTA MALANG    

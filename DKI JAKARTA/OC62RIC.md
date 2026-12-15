@@ -1,4 +1,4 @@
 # OC62RIC
-![Foto](https://portal.pocindonesia.web.id//data/foto/2/e/a/2eaee093b79c748b249f8b6b5a8c49d5.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/2/e/a/2eaee093b79c748b249f8b6b5a8c49d5.jpg)    
 Nama: Ricky Rollend Tjandra    
 Domisili: Kota Administrasi Jakarta Barat    

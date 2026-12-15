@@ -1,4 +1,4 @@
 # OC62OFL
-![Foto](https://portal.pocindonesia.web.id//data/foto/2/1/9/2195cb4524c64340f657c2b478ce7b87.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/2/1/9/2195cb4524c64340f657c2b478ce7b87.jpg)    
 Nama: Yohanes Dwi Indra Lesmana    
 Domisili: KOTA SUKABUMI    

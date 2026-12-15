@@ -1,4 +1,4 @@
 # OC62OER
-![Foto](https://portal.pocindonesia.web.id//data/foto/5/c/7/5c7eea8a87cafe4fa9bfefdd18c9b4df.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/5/c/7/5c7eea8a87cafe4fa9bfefdd18c9b4df.jpg)    
 Nama: Andreas Prasetyo    
 Domisili: KOTA MALANG    

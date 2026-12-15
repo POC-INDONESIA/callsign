@@ -1,4 +1,4 @@
 # OC62YN
-![Foto](https://portal.pocindonesia.web.id//data/foto/5/4/3/543fa67c7002c29ffae5409a7a141b1b.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/5/4/3/543fa67c7002c29ffae5409a7a141b1b.jpg)    
 Nama: YONO SYAHPUTRA    
 Domisili: KAB. NAGAN RAYA    

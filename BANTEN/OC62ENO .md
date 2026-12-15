@@ -1,4 +1,4 @@
 # OC62ENO 
-![Foto](https://portal.pocindonesia.web.id//data/foto/2/2/c/22c7e3d46c62baf1fa2e4c0f8d9be0cd.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/2/2/c/22c7e3d46c62baf1fa2e4c0f8d9be0cd.jpg)    
 Nama: Endro Nugroho     
 Domisili: Kota Tangerang    

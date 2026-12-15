@@ -1,4 +1,4 @@
 # OC62FEJ
-![Foto](https://portal.pocindonesia.web.id//data/foto/7/1/4/7146d5e65d5550bed5490363c56e9557.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/7/1/4/7146d5e65d5550bed5490363c56e9557.jpg)    
 Nama: Slamet Widodo    
 Domisili: KAB. KARANGANYAR    

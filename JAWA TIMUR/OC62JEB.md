@@ -1,4 +1,4 @@
 # OC62JEB
-![Foto](https://portal.pocindonesia.web.id//data/foto/6/5/7/6577e1b269e7c7ff81e65830b227a13a.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/6/5/7/6577e1b269e7c7ff81e65830b227a13a.jpg)    
 Nama: Karsono    
 Domisili: KAB. TUBAN    

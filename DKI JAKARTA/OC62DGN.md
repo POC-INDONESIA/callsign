@@ -1,4 +1,4 @@
 # OC62DGN
-![Foto](https://portal.pocindonesia.web.id//data/foto/c/d/c/cdc4f444bc67d539f95ce7f66f295c3b.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/c/d/c/cdc4f444bc67d539f95ce7f66f295c3b.jpg)    
 Nama: Samsul Maarif    
 Domisili: Kota Administrasi Jakarta Barat    

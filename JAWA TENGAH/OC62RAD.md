@@ -1,4 +1,4 @@
 # OC62RAD
-![Foto](https://portal.pocindonesia.web.id//data/foto/1/5/d/15d79243edee7014462367a37d10f56e.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/1/5/d/15d79243edee7014462367a37d10f56e.jpg)    
 Nama: Suganda Kartarahardja    
 Domisili: KAB. BREBES    
