@@ -1,4 +1,4 @@
 # OC62AGS
-![Foto](https://portal.pocindonesia.com//data/foto/e/b/2/eb2f297ceea9db63059307ef27bb6654.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/b/0/2/b0270e8c8beb3a0f3c6b8ea1c77b0bb0.jpg)    
 Nama: AGUS SUPRIYADI    
 Domisili: Kabupaten Musi Rawas    

@@ -1,4 +1,4 @@
 # OC62YEL
-![Foto](https://portal.pocindonesia.com//data/foto/8/6/b/86b182a23794ab8ee409fe2cd9662a87.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/a/7/6/a7635e67bc23ccfea4e060666cc18c1a.jpg)    
 Nama: Slamet Munjahid    
 Domisili: Kabupaten Tangerang    
