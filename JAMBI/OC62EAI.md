@@ -1,4 +1,4 @@
 # OC62EAI
-![Foto](https://portal.pocindonesia.com//data/foto/c/9/a/c9af81d8a6282722e84d54f0fc099464.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/1/9/a/19af0aad05d525ca681299688cedf7c7.jpg)    
 Nama: MUAMAR QADAFI    
 Domisili: Kabupaten Batanghari    
