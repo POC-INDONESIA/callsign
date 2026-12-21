@@ -1,4 +1,4 @@
 # OC62ARC
-![Foto](https://portal.pocindonesia.com//data/foto/f/2/4/f24e2700532fdecaf8dc46d6a153dbc9.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/b/d/4/bd4ed0a37adb3dba2b782c69cea1eecc.jpg)    
 Nama: Dony Chandra    
 Domisili: Kota Bekasi    
