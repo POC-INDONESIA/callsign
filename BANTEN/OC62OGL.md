@@ -1,4 +1,4 @@
 # OC62OGL
-![Foto](https://portal.pocindonesia.com//data/foto/c/e/d/ced24fa07703974a1997b7a57684ecaa.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/0/1/4/0144712dd81be0c3d9724f5e56ce6685.jpg)    
 Nama: Firman.N    
 Domisili: Kota Tangerang Selatan    

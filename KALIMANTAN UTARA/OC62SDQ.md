@@ -1,4 +1,4 @@
 # OC62SDQ
-![Foto](https://portal.pocindonesia.com//data/foto/5/1/f/51f138b8f61b458ea78f463648e811b0.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/0/1/2/01228370673646f0fbfbb5cd25cf8875.jpg)    
 Nama: NIRWANSYAH    
 Domisili: Kota Tarakan    
