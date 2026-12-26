@@ -1,4 +1,4 @@
 # OC62YTX
-![Foto](https://portal.pocindonesia.com//data/foto/0/3/b/03b793cf7feb209422a9c691e7572494.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/2/5/d/25d31e161b661bd68c268f805e071a4b.jpg)    
 Nama: IDRUS UMAR    
 Domisili: Kabupaten Toli-Toli    
