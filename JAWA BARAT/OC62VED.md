@@ -1,4 +1,4 @@
 # OC62VED
-![Foto](https://portal.pocindonesia.com//data/foto/2/9/a/29ae32707c315471ff3332234202a97f.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/2/7/d/27dc488e44dfb309c17341b1571ce553.jpg)    
 Nama: Nipan Apandi    
-Domisili: KOTA BEKASI    
+Domisili: Kota Bekasi    
