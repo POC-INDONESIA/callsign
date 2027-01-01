@@ -1,4 +1,4 @@
 # OC62HMB
-![Foto](https://portal.pocindonesia.com//data/foto/9/4/7/947331df1e8a19434f90cfa35fda0a70.jpg)    
+![Foto](https://portal.pocindonesia.com//data/foto/f/0/9/f099a79ce8298eded5852cca145afb92.jpg)    
 Nama: A HIRAWAN    
 Domisili: Kabupaten Lampung Barat    
